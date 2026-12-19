@@ -1,0 +1,6 @@
+```text
+*.exe
+*.obj
+*.ilk
+*.pdb
+.vscode/
